@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLIPIT pay - The Future of Finance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-text">FLIPIT</span>
+                    <span class="logo-pay">pay</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How it works</a>
+                    <a href="#security">Security</a>
+                    <a href="#pricing">Pricing</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="#" class="btn-secondary">Sign in</a>
+                    <a href="#" class="btn-primary">Get started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-gradient"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    The new way to
+                    <span class="gradient-text">manage money</span>
+                </h1>
+                <p class="hero-subtitle">
+                    FLIPIT pay brings together biometric payments, digital credit cards, 
+                    and loyalty rewards in one seamless experience. Built for the modern world.
+                </p>
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary btn-large"><span>Start now</span></a>
+                    <a href="#" class="btn-link">Contact sales →</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+            <div class="dashboard-preview">
+                <!-- Payment Form Card -->
+                <div class="stripe-card payment-card">
+                    <div class="payment-header">
+                        <div class="magazine-cover">
+                            <div class="cover-title">Issue 001</div>
+                        </div>
+                        <div class="magazine-info">
+                            <div class="magazine-name">Abstraction Magazine</div>
+                            <div class="magazine-price">$19 per month</div>
+                        </div>
+                    </div>
+                    <button class="apple-pay-btn">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M11.373 1.58c-.828 0-1.873.476-2.443 1.103-.622.68-1.17 1.78-1.002 2.832.98.08 2.07-.456 2.87-1.13.595-.6 1.05-1.5.975-2.38-.93-.04-1.88.28-2.4.78zm2.13 2.7c-.7.7-1.73 1.24-2.73 1.24-.12 0-.24-.01-.36-.01-.95-.08-1.86.36-2.46.96-1.2 1.2-1.55 2.98-1.2 4.6.35 1.62 1.3 3.08 2.6 3.98.65.45 1.4.7 2.18.7.12 0 .24 0 .36-.01.95-.08 1.86-.36 2.46-.96.7-.7 1.24-1.73 1.24-2.73 0-.12-.01-.24-.01-.36-.08-.95.36-1.86.96-2.46 1.2-1.2 2.98-1.55 4.6-1.2 1.62.35 3.08 1.3 3.98 2.6.45.65.7 1.4.7 2.18 0 .12 0 .24-.01.36-.08.95-.36 1.86-.96 2.46-.7.7-1.73 1.24-2.73 1.24-.12 0-.24-.01-.36-.01-.95-.08-1.86.36-2.46.96z"/>
+                        </svg>
+                        Pay
+                    </button>
+                    <div class="divider">Or pay with card</div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="you@example.com" />
+                    </div>
+                    <div class="form-group">
+                        <label>Card Information</label>
+                        <div class="card-input-row">
+                            <input type="text" placeholder="1234 1234 1234 1234" class="card-number-input" />
+                            <input type="text" placeholder="MM/YY" class="card-date" />
+                            <input type="text" placeholder="CVC" class="card-cvc" />
+                        </div>
+                        <div class="card-icons">
+                            <span class="card-icon">Visa</span>
+                            <span class="card-icon">MC</span>
+                            <span class="card-icon">Amex</span>
+                            <span class="card-icon">Discover</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Country or region</label>
+                        <select>
+                            <option>United States</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>ZIP</label>
+                        <input type="text" placeholder="12345" />
+                    </div>
+                    <button class="pay-btn">Pay $19.00</button>
+                </div>
+                
+                <!-- Dashboard Metrics Card -->
+                <div class="stripe-card metrics-card">
+                    <div class="metrics-header">
+                        <select class="company-select">
+                            <option>ROCKET RIDES</option>
+                        </select>
+                        <div class="search-bar">Q Search</div>
+                    </div>
+                    <div class="metrics-section">
+                        <div class="metric-row">
+                            <div>
+                                <div class="metric-label">Today</div>
+                                <div class="metric-value">$3,528,198.72</div>
+                                <div class="metric-time">2:00 PM</div>
+                            </div>
+                            <div>
+                                <div class="metric-label">Yesterday</div>
+                                <div class="metric-value">$2,931,556.34</div>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <svg class="line-chart" viewBox="0 0 200 60">
+                                <polyline points="0,50 20,48 40,45 60,42 80,38 100,35 120,32 140,30 160,28 180,25 200,22" 
+                                    fill="none" stroke="var(--primary-color)" stroke-width="2"/>
+                            </svg>
+                            <div class="chart-labels">
+                                <span>12:00 AM</span>
+                                <span>Now, 2:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="metrics-section">
+                        <div class="metric-title">Net volume from sales <span class="metric-change">+32.8%</span></div>
+                        <div class="metric-row">
+                            <div>
+                                <div class="metric-value-small">$39,274.29</div>
+                            </div>
+                            <div>
+                                <div class="metric-value-small muted">$29,573.54</div>
+                            </div>
+                        </div>
+                        <div class="chart-container small">
+                            <svg class="line-chart" viewBox="0 0 150 40">
+                                <polyline points="0,35 15,33 30,30 45,28 60,25 75,22 90,20 105,18 120,15 135,12 150,10" 
+                                    fill="none" stroke="var(--primary-color)" stroke-width="2"/>
+                            </svg>
+                            <div class="chart-labels">
+                                <span>Apr 20</span>
+                                <span>Today</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="metrics-section">
+                        <div class="metric-title">New customers</div>
+                        <div class="metric-row">
+                            <div>
+                                <div class="metric-value-small">37</div>
+                            </div>
+                            <div>
+                                <div class="metric-value-small muted">28</div>
+                            </div>
+                        </div>
+                        <div class="bar-chart">
+                            <div class="bar" style="height: 60%"></div>
+                            <div class="bar" style="height: 45%"></div>
+                            <div class="bar" style="height: 70%"></div>
+                            <div class="bar" style="height: 55%"></div>
+                            <div class="bar" style="height: 80%"></div>
+                            <div class="bar" style="height: 65%"></div>
+                            <div class="bar" style="height: 90%"></div>
+                        </div>
+                        <div class="chart-labels">
+                            <span>Apr 20</span>
+                            <span>Today</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Built for developers, designed for everyone</h2>
+                <p class="section-subtitle">Everything you need to accept payments, manage finances, and grow your business.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="#00BFA6" opacity="0.1"/>
+                            <path d="M16 10V22M10 16H22" stroke="#00BFA6" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Biometric Payments</h3>
+                    <p class="feature-description">
+                        Secure transactions with fingerprint and face recognition. 
+                        Pay instantly with just a touch or a glance.
+                    </p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="#FF6B6B" opacity="0.1"/>
+                            <rect x="8" y="12" width="16" height="10" rx="2" stroke="#FF6B6B" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Digital Credit Cards</h3>
+                    <p class="feature-description">
+                        Create virtual credit cards instantly on your mobile device. 
+                        No physical card needed—just add to your wallet and pay.
+                    </p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="#FFD93D" opacity="0.1"/>
+                            <path d="M16 8L20 14L26 15L22 20L23 26L16 23L9 26L10 20L6 15L12 14L16 8Z" stroke="#FFD93D" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Loyalty Points</h3>
+                    <p class="feature-description">
+                        Earn points on every purchase and redeem them instantly. 
+                        Track rewards across all your favorite merchants.
+                    </p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="#6BCB77" opacity="0.1"/>
+                            <path d="M10 22L16 10L22 22" stroke="#6BCB77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Analytics</h3>
+                    <p class="feature-description">
+                        Get insights into your spending patterns with AI-powered 
+                        analytics and personalized financial recommendations.
+                    </p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="#FF8A65" opacity="0.1"/>
+                            <path d="M16 8L20 12L24 8L20 16L28 16L20 20L24 28L16 24L8 28L12 20L4 16L12 16L16 8Z" stroke="#FF8A65" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Bank-Level Security</h3>
+                    <p class="feature-description">
+                        Your data is encrypted with military-grade security. 
+                        We never store your biometric data on our servers.
+                    </p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="8" fill="#1DE9B6" opacity="0.1"/>
+                            <path d="M16 8L20 12L24 8L20 16L28 16L20 20L24 28L16 24L8 28L12 20L4 16L12 16L16 8Z" stroke="#1DE9B6" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Lightning Fast</h3>
+                    <p class="feature-description">
+                        Process payments in milliseconds. No waiting, no delays— 
+                        just instant, seamless transactions.
+                    </p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Modular solutions</div>
+                <h2 class="section-title">A fully integrated suite of financial products</h2>
+                <p class="section-subtitle">Everything connects seamlessly. Make a payment, earn points, track analytics—all in one unified system.</p>
+            </div>
+            <div class="flow-diagram">
+                <svg class="connection-lines" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet">
+                    <!-- Animated connection paths -->
+                    <path class="connection-path path-1" d="M 200 150 Q 300 100 400 150" fill="none" stroke="url(#gradient1)" stroke-width="3" stroke-dasharray="10,5"/>
+                    <path class="connection-path path-2" d="M 400 150 Q 500 200 600 250" fill="none" stroke="url(#gradient2)" stroke-width="3" stroke-dasharray="10,5"/>
+                    <path class="connection-path path-3" d="M 600 250 Q 700 300 800 350" fill="none" stroke="url(#gradient3)" stroke-width="3" stroke-dasharray="10,5"/>
+                    <path class="connection-path path-4" d="M 200 150 Q 400 250 600 250" fill="none" stroke="url(#gradient4)" stroke-width="3" stroke-dasharray="10,5" opacity="0.6"/>
+                    <path class="connection-path path-5" d="M 400 150 Q 600 200 800 350" fill="none" stroke="url(#gradient5)" stroke-width="3" stroke-dasharray="10,5" opacity="0.4"/>
+                    
+                    <!-- Gradient definitions -->
+                    <defs>
+                        <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#00BFA6;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#FF6B6B;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#FFD93D;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#FFD93D;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#6BCB77;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="gradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#00BFA6;stop-opacity:0.6" />
+                            <stop offset="100%" style="stop-color:#FFD93D;stop-opacity:0.6" />
+                        </linearGradient>
+                        <linearGradient id="gradient5" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:0.4" />
+                            <stop offset="100%" style="stop-color:#6BCB77;stop-opacity:0.4" />
+                        </linearGradient>
+                        <linearGradient id="centerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00BFA6;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#FF6B6B;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#FFD93D;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                
+                <!-- Flow Components -->
+                <div class="flow-component component-1" data-component="biometric">
+                    <div class="component-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#00BFA6" opacity="0.1"/>
+                            <circle cx="24" cy="20" r="6" fill="#00BFA6" opacity="0.3"/>
+                            <path d="M16 32C16 28 20 26 24 26C28 26 32 28 32 32" stroke="#00BFA6" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="component-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                    </div>
+                    <div class="component-label">Biometric Pay</div>
+                </div>
+
+                <div class="flow-component component-2" data-component="cards">
+                    <div class="component-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#FF6B6B" opacity="0.1"/>
+                            <rect x="12" y="18" width="24" height="16" rx="3" stroke="#FF6B6B" stroke-width="3"/>
+                            <rect x="12" y="22" width="8" height="4" rx="1" fill="#FF6B6B" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="component-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                    </div>
+                    <div class="component-label">Digital Cards</div>
+                </div>
+
+                <div class="flow-component component-3" data-component="loyalty">
+                    <div class="component-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#FFD93D" opacity="0.1"/>
+                            <path d="M24 14L28 20L36 22L30 28L31 36L24 32L17 36L18 28L12 22L20 20L24 14Z" fill="#FFD93D" opacity="0.3"/>
+                            <path d="M24 14L28 20L36 22L30 28L31 36L24 32L17 36L18 28L12 22L20 20L24 14Z" stroke="#FFD93D" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="component-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                    </div>
+                    <div class="component-label">Loyalty Points</div>
+                </div>
+
+                <div class="flow-component component-4" data-component="analytics">
+                    <div class="component-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect width="48" height="48" rx="12" fill="#6BCB77" opacity="0.1"/>
+                            <path d="M14 32L18 24L22 28L26 20L30 26L34 18" stroke="#6BCB77" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="18" cy="24" r="2" fill="#6BCB77"/>
+                            <circle cx="22" cy="28" r="2" fill="#6BCB77"/>
+                            <circle cx="26" cy="20" r="2" fill="#6BCB77"/>
+                            <circle cx="30" cy="26" r="2" fill="#6BCB77"/>
+                            <circle cx="34" cy="18" r="2" fill="#6BCB77"/>
+                        </svg>
+                    </div>
+                    <div class="component-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                    </div>
+                    <div class="component-label">Analytics</div>
+                </div>
+
+                <!-- Central Hub -->
+                <div class="flow-component component-center" data-component="hub">
+                    <div class="component-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                            <rect width="64" height="64" rx="16" fill="url(#centerGradient)" opacity="0.15"/>
+                            <circle cx="32" cy="32" r="20" stroke="url(#centerGradient)" stroke-width="3"/>
+                            <circle cx="32" cy="32" r="12" fill="url(#centerGradient)" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="component-label">FLIPIT Hub</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Section -->
+    <section id="security" class="security">
+        <div class="container">
+            <div class="security-content">
+                <div class="security-text">
+                    <h2 class="section-title">Your security is our priority</h2>
+                    <p class="section-subtitle">
+                        We use industry-leading security measures to protect your financial data. 
+                        Your biometric information is stored locally on your device and never 
+                        transmitted to our servers.
+                    </p>
+                    <div class="security-features">
+                        <div class="security-feature">
+                            <div class="security-check">✓</div>
+                            <span>256-bit encryption</span>
+                        </div>
+                        <div class="security-feature">
+                            <div class="security-check">✓</div>
+                            <span>PCI DSS compliant</span>
+                        </div>
+                        <div class="security-feature">
+                            <div class="security-check">✓</div>
+                            <span>Biometric data stays on device</span>
+                        </div>
+                        <div class="security-feature">
+                            <div class="security-check">✓</div>
+                            <span>Regular security audits</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="security-visual">
+                    <div class="shield-icon">🛡️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to transform your finances?</h2>
+                <p class="cta-subtitle">
+                    Join millions of users who trust FLIPIT pay for their daily transactions.
+                </p>
+                <div class="cta-actions">
+                    <a href="#" class="btn-primary btn-large"><span>Get started for free</span></a>
+                    <a href="#" class="btn-secondary btn-large"><span>Contact sales</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">FLIPIT</span>
+                        <span class="logo-pay">pay</span>
+                    </div>
+                    <p class="footer-tagline">The future of finance, today.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">Security</a>
+                        <a href="#">API</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Contact</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">Support</a>
+                        <a href="#">Community</a>
+                        <a href="#">Status</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Legal</h4>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Licenses</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FLIPIT pay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
